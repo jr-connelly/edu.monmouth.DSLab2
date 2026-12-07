@@ -1,0 +1,66 @@
+Circles - indexed for loop:
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circles - enhanced for loop:
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circles - Iterator:
+Circle [radius=100 name=c1]
+Circle [radius=2 name=c2]
+Circle [radius=30 name=c3]
+Circle [radius=408 name=c4]
+Circle [radius=5 name=c5]
+Circle [radius=5 name=c3]
+Circle [radius=8 name=c4]
+Circles - sorted:
+Circle [radius=2 name=c2] area=12.566370614359172
+Circle [radius=5 name=c3] area=78.53981633974483
+Circle [radius=5 name=c5] area=78.53981633974483
+Circle [radius=8 name=c4] area=201.06192982974676
+Circle [radius=30 name=c3] area=2827.4333882308138
+Circle [radius=100 name=c1] area=31415.926535897932
+Circle [radius=408 name=c4] area=522962.0794871713
+Circles in ascending order: true
+
+Rectangles - indexed for loop:
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+Rectangles - enhanced for loop:
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+Rectangles - Iterator:
+Rectangle [width=10, height=12, name=r1]
+Rectangle [width=3, height=3, name=r3]
+Rectangle [width=4, height=32, name=r4]
+Rectangle [width=5, height=1, name=r5]
+Rectangle [width=10, height=12, name=r0]
+Rectangle [width=2, height=20, name=r2]
+Rectangles - sorted:
+Rectangle [width=5, height=1, name=r5] area=5.0
+Rectangle [width=3, height=3, name=r3] area=9.0
+Rectangle [width=2, height=20, name=r2] area=40.0
+Rectangle [width=10, height=12, name=r0] area=120.0
+Rectangle [width=10, height=12, name=r1] area=120.0
+Rectangle [width=4, height=32, name=r4] area=128.0
+Rectangles in ascending order: true
+
+Circle [radius=98 name=cx] not found
+Rectangle [width=4, height=4, name=r4] not found
